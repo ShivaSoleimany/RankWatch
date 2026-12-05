@@ -3,6 +3,7 @@
 **TL;DR.** AI monitors score each agent transcript on its own (for example, suspicion 0–100), and humans audit only the top 1–2%. We test whether monitors that *compare and rank* transcripts catch more hidden sabotage at the same audit budget and the same compute, and whether any gain comes from ranking itself or just from better calibration.
 
 Full plan (phases, decision points, literature): [`docs/ranking_monitors_research_plan.md`](docs/ranking_monitors_research_plan.md)
+Execution guide (what to run at each stage, setup, checklists): [`docs/execution_guide.md`](docs/execution_guide.md)
 
 ---
 
